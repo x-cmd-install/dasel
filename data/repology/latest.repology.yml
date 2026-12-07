@@ -1,4 +1,4 @@
-- repo: kali_rolling
+- repo: raspbian_testing
   subrepo: main
   srcname: dasel
   binnames:
@@ -13,14 +13,6 @@
     - puida@debian.org
   categories:
     - misc
-- repo: gnuguix
-  srcname: dasel
-  binname: dasel
-  visiblename: dasel
-  version: 3.11.1
-  origversion: null
-  status: outdated
-  summary: Tool to work with JSON, TOML, YAML, XML and CSV files
 - repo: alpine_3_18
   subrepo: community
   srcname: dasel
@@ -151,65 +143,70 @@
     - michal@polanski.me
   licenses:
     - MIT
-- repo: alpine_3_22
-  subrepo: community
+- repo: aur
   srcname: dasel
   binname: dasel
-  visiblename: dasel
-  version: 2.8.1
-  origversion: 2.8.1-r10
-  status: outdated
-  summary: Query and modify data structures using selector strings
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: dasel
-  binname: dasel-bash-completion
-  visiblename: dasel-bash-completion
-  version: 2.8.1
-  origversion: 2.8.1-r10
-  status: outdated
-  summary: Bash completions for dasel
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: dasel
-  binname: dasel-fish-completion
-  visiblename: dasel-fish-completion
-  version: 2.8.1
-  origversion: 2.8.1-r10
-  status: outdated
-  summary: Fish completions for dasel
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: dasel
-  binname: dasel-zsh-completion
-  visiblename: dasel-zsh-completion
-  version: 2.8.1
-  origversion: 2.8.1-r10
-  status: outdated
-  summary: Zsh completions for dasel
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: homebrew
-  srcname: dasel
   visiblename: dasel
   version: 3.11.2
-  origversion: null
+  origversion: 3.11.2-1
   status: newest
-  summary: JSON, YAML, TOML, XML, and CSV query and modification tool
+  summary: Select, put and delete data from CSV, HCL, INI, JSON, KDL, TOML, XML and YAML files with a single CLI tool
+  maintainers:
+    - kseistrup@aur
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: dasel
+  binname: dasel
+  visiblename: dasel
+  version: 2.8.1
+  origversion: 2.8.1-r10
+  status: outdated
+  summary: Query and modify data structures using selector strings
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: dasel
+  binname: dasel-bash-completion
+  visiblename: dasel-bash-completion
+  version: 2.8.1
+  origversion: 2.8.1-r10
+  status: outdated
+  summary: Bash completions for dasel
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: dasel
+  binname: dasel-fish-completion
+  visiblename: dasel-fish-completion
+  version: 2.8.1
+  origversion: 2.8.1-r10
+  status: outdated
+  summary: Fish completions for dasel
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: dasel
+  binname: dasel-zsh-completion
+  visiblename: dasel-zsh-completion
+  version: 2.8.1
+  origversion: 2.8.1-r10
+  status: outdated
+  summary: Zsh completions for dasel
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
 - repo: alpine_3_23
   subrepo: community
   srcname: dasel
@@ -288,6 +285,18 @@
     - michal@polanski.me
   licenses:
     - MIT
+- repo: aur
+  srcname: dasel-bin
+  binname: dasel-bin
+  visiblename: dasel-bin
+  version: 3.11.2
+  origversion: 3.11.2-1
+  status: newest
+  summary: Query and update data structures from the command line.
+  maintainers:
+    - zoorat@aur
+  licenses:
+    - MIT
 - repo: alpine_3_24
   subrepo: community
   srcname: dasel
@@ -309,6 +318,58 @@
   version: 2.8.1
   origversion: 2.8.1-r17
   status: outdated
+  summary: Zsh completions for dasel
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: dasel
+  binname: dasel
+  visiblename: dasel
+  version: 3.11.2
+  origversion: 3.11.2-r0
+  status: newest
+  summary: Query and modify data structures using selector strings
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: dasel
+  binname: dasel-bash-completion
+  visiblename: dasel-bash-completion
+  version: 3.11.2
+  origversion: 3.11.2-r0
+  status: newest
+  summary: Bash completions for dasel
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: dasel
+  binname: dasel-fish-completion
+  visiblename: dasel-fish-completion
+  version: 3.11.2
+  origversion: 3.11.2-r0
+  status: newest
+  summary: Fish completions for dasel
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: dasel
+  binname: dasel-zsh-completion
+  visiblename: dasel-zsh-completion
+  version: 3.11.2
+  origversion: 3.11.2-r0
+  status: newest
   summary: Zsh completions for dasel
   maintainers:
     - michal@polanski.me
@@ -340,13 +401,6 @@
     - michal@polanski.me
   licenses:
     - MIT
-- repo: homebrew
-  srcname: dasel
-  visiblename: dasel
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: JSON, YAML, TOML, XML, and CSV query and modification tool
 - repo: alpine_edge
   subrepo: community
   srcname: dasel
@@ -389,30 +443,6 @@
     - MIT
   categories:
     - Development/Other
-- repo: aur
-  srcname: dasel
-  binname: dasel
-  visiblename: dasel
-  version: 3.11.2
-  origversion: 3.11.2-1
-  status: newest
-  summary: Select, put and delete data from CSV, HCL, INI, JSON, KDL, TOML, XML and YAML files with a single CLI tool
-  maintainers:
-    - kseistrup@aur
-  licenses:
-    - MIT
-- repo: aur
-  srcname: dasel-bin
-  binname: dasel-bin
-  visiblename: dasel-bin
-  version: 3.11.2
-  origversion: 3.11.2-1
-  status: newest
-  summary: Query and update data structures from the command line.
-  maintainers:
-    - zoorat@aur
-  licenses:
-    - MIT
 - repo: chocolatey
   binname: dasel
   visiblename: dasel
@@ -524,6 +554,43 @@
     - ISC
   categories:
     - app-misc
+- repo: gnuguix
+  srcname: dasel
+  binname: dasel
+  visiblename: dasel
+  version: 3.11.1
+  origversion: null
+  status: outdated
+  summary: Tool to work with JSON, TOML, YAML, XML and CSV files
+- repo: homebrew
+  srcname: dasel
+  visiblename: dasel
+  version: 3.11.2
+  origversion: null
+  status: newest
+  summary: JSON, YAML, TOML, XML, and CSV query and modification tool
+- repo: homebrew
+  srcname: dasel
+  visiblename: dasel
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: JSON, YAML, TOML, XML, and CSV query and modification tool
+- repo: kali_rolling
+  subrepo: main
+  srcname: dasel
+  binnames:
+    - dasel
+    - golang-github-tomwright-dasel-dev
+  visiblename: dasel
+  version: 3.11.2
+  origversion: 3.11.2-3
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - puida@debian.org
+  categories:
+    - misc
 - repo: liguros_stable
   srcname: app-misc/dasel
   visiblename: app-misc/dasel
@@ -541,6 +608,21 @@
     - ISC
   categories:
     - app-misc
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
+  srcname: dasel
+  binnames:
+    - dasel
+    - golang-github-tomwright-dasel-dev
+  visiblename: dasel
+  version: 3.11.2
+  origversion: 3.11.2-2
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - puida@debian.org
+  categories:
+    - universe/misc
 - repo: liguros_develop
   srcname: app-misc/dasel
   visiblename: app-misc/dasel
@@ -650,7 +732,7 @@
   licenses:
     - MIT
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: dasel
   binnames:
     - dasel
@@ -665,7 +747,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: dasel
   binnames:
     - dasel
@@ -743,21 +825,6 @@
   maintainers:
     - team+pkg-go@tracker.debian.org
     - guilherme@puida.xyz
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: dasel
-  binnames:
-    - dasel
-    - golang-github-tomwright-dasel-dev
-  visiblename: dasel
-  version: 3.11.2
-  origversion: 3.11.2-3
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - puida@debian.org
   categories:
     - misc
 - repo: scoop
@@ -852,21 +919,6 @@
   maintainers:
     - team+pkg-go@tracker.debian.org
     - guilherme@puida.xyz
-  categories:
-    - universe/misc
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
-  srcname: dasel
-  binnames:
-    - dasel
-    - golang-github-tomwright-dasel-dev
-  visiblename: dasel
-  version: 3.11.2
-  origversion: 3.11.2-2
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - puida@debian.org
   categories:
     - universe/misc
 - repo: ubuntu_27_04
