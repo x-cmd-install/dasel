@@ -14,15 +14,15 @@ x install dasel
 
 ## Code insight
 
-Total: **30,130** lines of code across **286** files in the top 5 languages.
+Total: **30,170** lines of code across **286** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 30,062 | 985 | 3,517 | 275 |
+| Go | 30,102 | 985 | 3,519 | 275 |
 | Toml | 47 | 15 | 21 | 1 |
 | Dockerfile | 12 | 0 | 6 | 1 |
 | Yaml | 9 | 1 | 3 | 1 |
-| Markdown | 0 | 904 | 518 | 8 |
+| Markdown | 0 | 906 | 518 | 8 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.11.2` (2026-06-27)
-- **Last commit**: 2026-11-02
+- **Last commit**: 2026-12-09
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 8,233 · **Forks**: 197 · **Open issues**: 209 · **Contributors**: 35
+- **Stars**: 8,239 · **Forks**: 198 · **Open issues**: 209 · **Contributors**: 37
 
 ## Totals (cumulative)
 
-- **Releases**: 110 · **Merged PRs**: 193 · **Open PRs**: 21 · **Closed issues**: 193 · **Open issues**: 16 · **Commits**: 882
+- **Releases**: 110 · **Merged PRs**: 196 · **Open PRs**: 20 · **Closed issues**: 193 · **Open issues**: 16 · **Commits**: 885
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 8 | 0 | 2 | 0 |
-| last60d | 2026-10-09 | 0 | 1 | 12 | 1 | 2 | 4 |
-| 90d | 2026-09-09 | 0 | 2 | 14 | 1 | 2 | 4 |
-| last180d | 2026-06-11 | 2 | 8 | 15 | 3 | 2 | 12 |
-| 360d | 2025-12-13 | 26 | 33 | 21 | 22 | 2 | 110 |
-| last720d | 2024-12-18 | 26 | 50 | 21 | 34 | 5 | 172 |
+| 30d | 2026-11-09 | 0 | 3 | 5 | 0 | 1 | 3 |
+| last60d | 2026-10-10 | 0 | 4 | 11 | 1 | 2 | 7 |
+| 90d | 2026-09-10 | 0 | 5 | 13 | 1 | 2 | 7 |
+| last180d | 2026-06-12 | 2 | 11 | 14 | 3 | 2 | 15 |
+| 360d | 2025-12-14 | 26 | 36 | 20 | 22 | 2 | 113 |
+| last720d | 2024-12-19 | 26 | 53 | 20 | 34 | 5 | 175 |
 
 ## Release assets
 
@@ -86,22 +86,6 @@ Lowest-scoring checks:
 | [dasel_windows_amd64.exe](https://github.com/tomwright/dasel/releases/download/v3.11.2/dasel_windows_amd64.exe) | 10.3 MiB | `native/win/x64` |
 | [dasel_windows_amd64.exe.gz](https://github.com/tomwright/dasel/releases/download/v3.11.2/dasel_windows_amd64.exe.gz) | 3.9 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **97** distros on [repology.org](https://repology.org/project/dasel). **30** are ✅ on the latest upstream release, **44** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.11.2` | ✅ latest |
-| Debian 14 | `3.11.2` | ✅ latest |
-| Debian 13 | `2.8.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.8.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.6.0` | ⚠️ outdated |
-| Homebrew | `3.11.2` | ✅ latest |
-| Nix unstable | `3.11.2` | ✅ latest |
-| Void | `3.11.2` | ✅ latest |
-| Alpine edge | `3.11.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for dasel lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dasel` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -111,4 +95,4 @@ Install metadata for dasel lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T09:56:24Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T09:51:37Z._
