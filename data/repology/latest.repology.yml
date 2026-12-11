@@ -1,59 +1,3 @@
-- repo: wakemeops
-  subrepo: terminal
-  binname: dasel
-  visiblename: dasel
-  version: 3.2.3
-  origversion: 3.2.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: dasel
-  visiblename: dasel
-  version: 3.2.2
-  origversion: 3.2.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: dasel
-  visiblename: dasel
-  version: 3.2.1
-  origversion: 3.2.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: dasel
-  visiblename: dasel
-  version: 3.2.0
-  origversion: 3.2.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: nix_stable_25_05
-  srcname: dasel
-  visiblename: dasel
-  version: 2.8.1
-  origversion: null
-  status: outdated
-  summary: Query and update data structures from the command line
-  maintainers:
-    - mail-maintainer@0x4a6f.dev
-  licenses:
-    - MIT
-- repo: wakemeops
-  subrepo: terminal
-  binname: dasel
-  visiblename: dasel
-  version: 3.3.0
-  origversion: 3.3.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: alpine_3_18
   subrepo: community
   srcname: dasel
@@ -223,6 +167,17 @@
     - michal@polanski.me
   licenses:
     - MIT
+- repo: nix_stable_24_05
+  srcname: dasel
+  visiblename: dasel
+  version: 2.7.0
+  origversion: null
+  status: outdated
+  summary: Query and update data structures from the command line
+  maintainers:
+    - mail-maintainer@0x4a6f.dev
+  licenses:
+    - MIT
 - repo: alpine_3_22
   subrepo: community
   srcname: dasel
@@ -236,7 +191,124 @@
     - michal@polanski.me
   licenses:
     - MIT
-- repo: nix_stable_25_11
+- repo: alpine_3_23
+  subrepo: community
+  srcname: dasel
+  binname: dasel
+  visiblename: dasel
+  version: 2.8.1
+  origversion: 2.8.1-r15
+  status: outdated
+  summary: Query and modify data structures using selector strings
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: dasel
+  binname: dasel-bash-completion
+  visiblename: dasel-bash-completion
+  version: 2.8.1
+  origversion: 2.8.1-r15
+  status: outdated
+  summary: Bash completions for dasel
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: dasel
+  binname: dasel-fish-completion
+  visiblename: dasel-fish-completion
+  version: 2.8.1
+  origversion: 2.8.1-r15
+  status: outdated
+  summary: Fish completions for dasel
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: dasel
+  binname: dasel-zsh-completion
+  visiblename: dasel-zsh-completion
+  version: 2.8.1
+  origversion: 2.8.1-r15
+  status: outdated
+  summary: Zsh completions for dasel
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: dasel
+  binname: dasel
+  visiblename: dasel
+  version: 2.8.1
+  origversion: 2.8.1-r17
+  status: outdated
+  summary: Query and modify data structures using selector strings
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: dasel
+  binname: dasel-bash-completion
+  visiblename: dasel-bash-completion
+  version: 2.8.1
+  origversion: 2.8.1-r17
+  status: outdated
+  summary: Bash completions for dasel
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: dasel
+  binname: dasel-fish-completion
+  visiblename: dasel-fish-completion
+  version: 2.8.1
+  origversion: 2.8.1-r17
+  status: outdated
+  summary: Fish completions for dasel
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: dasel
+  binname: dasel-zsh-completion
+  visiblename: dasel-zsh-completion
+  version: 2.8.1
+  origversion: 2.8.1-r17
+  status: outdated
+  summary: Zsh completions for dasel
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: dasel
+  binname: dasel
+  visiblename: dasel
+  version: 3.11.2
+  origversion: 3.11.2-r0
+  status: outdated
+  summary: Query and modify data structures using selector strings
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
   srcname: dasel
   visiblename: dasel
   version: 2.8.1
@@ -247,123 +319,6 @@
     - mail-maintainer@0x4a6f.dev
   licenses:
     - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: dasel
-  binname: dasel
-  visiblename: dasel
-  version: 2.8.1
-  origversion: 2.8.1-r15
-  status: outdated
-  summary: Query and modify data structures using selector strings
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: dasel
-  binname: dasel-bash-completion
-  visiblename: dasel-bash-completion
-  version: 2.8.1
-  origversion: 2.8.1-r15
-  status: outdated
-  summary: Bash completions for dasel
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: dasel
-  binname: dasel-fish-completion
-  visiblename: dasel-fish-completion
-  version: 2.8.1
-  origversion: 2.8.1-r15
-  status: outdated
-  summary: Fish completions for dasel
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: dasel
-  binname: dasel-zsh-completion
-  visiblename: dasel-zsh-completion
-  version: 2.8.1
-  origversion: 2.8.1-r15
-  status: outdated
-  summary: Zsh completions for dasel
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: dasel
-  binname: dasel
-  visiblename: dasel
-  version: 2.8.1
-  origversion: 2.8.1-r17
-  status: outdated
-  summary: Query and modify data structures using selector strings
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: dasel
-  binname: dasel-bash-completion
-  visiblename: dasel-bash-completion
-  version: 2.8.1
-  origversion: 2.8.1-r17
-  status: outdated
-  summary: Bash completions for dasel
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: dasel
-  binname: dasel-fish-completion
-  visiblename: dasel-fish-completion
-  version: 2.8.1
-  origversion: 2.8.1-r17
-  status: outdated
-  summary: Fish completions for dasel
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: dasel
-  binname: dasel-zsh-completion
-  visiblename: dasel-zsh-completion
-  version: 2.8.1
-  origversion: 2.8.1-r17
-  status: outdated
-  summary: Zsh completions for dasel
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: dasel
-  binname: dasel
-  visiblename: dasel
-  version: 3.11.2
-  origversion: 3.11.2-r0
-  status: outdated
-  summary: Query and modify data structures using selector strings
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
 - repo: alpine_3_25
   subrepo: community
   srcname: dasel
@@ -377,15 +332,6 @@
     - michal@polanski.me
   licenses:
     - MIT
-- repo: wakemeops
-  subrepo: terminal
-  binname: dasel
-  visiblename: dasel
-  version: 3.8.0
-  origversion: 3.8.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: alpine_3_25
   subrepo: community
   srcname: dasel
@@ -690,9 +636,9 @@
   srcname: textproc/dasel
   binname: dasel
   visiblename: dasel
-  version: 3.11.2
+  version: 3.12.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Query and update JSON, TOML, YAML and XML from the command line.
   maintainers:
     - herbygillot@github
@@ -700,10 +646,10 @@
     - MIT
   categories:
     - textproc
-- repo: nix_stable_24_05
+- repo: nix_stable_25_05
   srcname: dasel
   visiblename: dasel
-  version: 2.7.0
+  version: 2.8.1
   origversion: null
   status: outdated
   summary: Query and update data structures from the command line
@@ -711,7 +657,7 @@
     - mail-maintainer@0x4a6f.dev
   licenses:
     - MIT
-- repo: nix_stable_24_11
+- repo: nix_stable_25_11
   srcname: dasel
   visiblename: dasel
   version: 2.8.1
@@ -813,9 +759,9 @@
   srcname: textproc/dasel
   binname: dasel
   visiblename: textproc/dasel
-  version: 3.11.2
-  origversion: 3.11.2nb8
-  status: outdated
+  version: 3.12.0
+  origversion: null
+  status: newest
   summary: Select, put and delete data from JSON, TOML, YAML, XML and CSV
   maintainers:
     - drixter@e-utp.net
@@ -886,30 +832,6 @@
   maintainers:
     - termux@github
 - repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: dasel
-  binnames:
-    - dasel
-    - golang-github-tomwright-dasel-dev
-  visiblename: dasel
-  version: 2.6.0
-  origversion: 2.6.0-1build1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - guilherme@puida.xyz
-  categories:
-    - universe/misc
-- repo: wakemeops
-  subrepo: terminal
-  binname: dasel
-  visiblename: dasel
-  version: 3.4.1
-  origversion: 3.4.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: ubuntu_24_04
   subrepo: noble-updates/universe
   srcname: dasel
   binnames:
@@ -918,6 +840,21 @@
   visiblename: dasel
   version: 2.6.0
   origversion: 2.6.0-1ubuntu0.3
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - guilherme@puida.xyz
+  categories:
+    - universe/misc
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: dasel
+  binnames:
+    - dasel
+    - golang-github-tomwright-dasel-dev
+  visiblename: dasel
+  version: 2.6.0
+  origversion: 2.6.0-1build1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -1085,6 +1022,24 @@
   subrepo: terminal
   binname: dasel
   visiblename: dasel
+  version: 3.8.0
+  origversion: 3.8.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: dasel
+  visiblename: dasel
+  version: 3.4.1
+  origversion: 3.4.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: dasel
+  visiblename: dasel
   version: 3.4.0
   origversion: 3.4.0-1~ops2deb
   status: legacy
@@ -1096,6 +1051,51 @@
   visiblename: dasel
   version: 3.3.1
   origversion: 3.3.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: dasel
+  visiblename: dasel
+  version: 3.3.0
+  origversion: 3.3.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: dasel
+  visiblename: dasel
+  version: 3.2.3
+  origversion: 3.2.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: dasel
+  visiblename: dasel
+  version: 3.2.2
+  origversion: 3.2.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: dasel
+  visiblename: dasel
+  version: 3.2.1
+  origversion: 3.2.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: dasel
+  visiblename: dasel
+  version: 3.2.0
+  origversion: 3.2.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
