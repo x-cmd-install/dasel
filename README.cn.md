@@ -14,15 +14,15 @@ x install dasel
 
 ## 代码洞察
 
-合计: **32,151** 行代码（覆盖前 5 种语言、共 **298** 个文件）。
+合计: **32,283** 行代码（覆盖前 5 种语言、共 **299** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 32,083 | 1,157 | 3,707 | 287 |
+| Go | 32,215 | 1,175 | 3,730 | 288 |
 | Toml | 47 | 15 | 21 | 1 |
 | Dockerfile | 12 | 0 | 6 | 1 |
 | Yaml | 9 | 1 | 3 | 1 |
-| Markdown | 0 | 974 | 538 | 8 |
+| Markdown | 0 | 979 | 538 | 8 |
 
 ## OpenSSF Scorecard 评分
 
@@ -42,65 +42,49 @@ x install dasel
 
 ## 发布
 
-- **最新版本**: `v3.12.0` (2026-12-09)
-- **最近提交**: 2026-12-10
+- **最新版本**: `v3.12.1` (2026-12-11)
+- **最近提交**: 2026-12-11
 - **Release 含资产**: 16 个
 
 ## 流行度
 
-- **Star**: 8,245 · **Fork**: 199 · **开放 issue**: 210 · **贡献者**: 46
+- **Star**: 8,234 · **Fork**: 200 · **开放 issue**: 210 · **贡献者**: 47
 
 ## 累计统计
 
-- **发布数**: 111 · **已合并 PR**: 222 · **开放 PR**: 9 · **已关闭 issue**: 197 · **开放 issue**: 13 · **提交数**: 913
+- **发布数**: 112 · **已合并 PR**: 227 · **开放 PR**: 5 · **已关闭 issue**: 198 · **开放 issue**: 12 · **提交数**: 918
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 22 | 1 | 2 | 0 | 31 |
-| last60d | 2026-10-12 | 1 | 28 | 2 | 3 | 1 | 35 |
-| 90d | 2026-09-12 | 1 | 31 | 2 | 3 | 1 | 35 |
-| last180d | 2026-06-14 | 3 | 37 | 3 | 5 | 1 | 43 |
-| 360d | 2025-12-16 | 26 | 61 | 9 | 23 | 1 | 141 |
-| last720d | 2024-12-21 | 27 | 79 | 9 | 37 | 3 | 203 |
+| 30d | 2026-11-12 | 2 | 27 | 2 | 2 | 0 | 36 |
+| last60d | 2026-10-13 | 2 | 33 | 3 | 3 | 1 | 40 |
+| 90d | 2026-09-13 | 2 | 36 | 3 | 3 | 1 | 40 |
+| last180d | 2026-06-15 | 4 | 42 | 4 | 5 | 1 | 48 |
+| 360d | 2025-12-17 | 25 | 65 | 5 | 21 | 1 | 146 |
+| last720d | 2024-12-22 | 28 | 84 | 5 | 37 | 3 | 208 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [dasel_darwin_amd64](https://github.com/tomwright/dasel/releases/download/v3.12.0/dasel_darwin_amd64) | 12.4 MiB | `native/darwin/x64` |
-| [dasel_darwin_amd64.gz](https://github.com/tomwright/dasel/releases/download/v3.12.0/dasel_darwin_amd64.gz) | 4.8 MiB | `native/darwin/x64` |
-| [dasel_darwin_arm64](https://github.com/tomwright/dasel/releases/download/v3.12.0/dasel_darwin_arm64) | 11.5 MiB | `native/darwin/arm64` |
-| [dasel_darwin_arm64.gz](https://github.com/tomwright/dasel/releases/download/v3.12.0/dasel_darwin_arm64.gz) | 4.4 MiB | `native/darwin/arm64` |
-| [dasel_linux_386](https://github.com/tomwright/dasel/releases/download/v3.12.0/dasel_linux_386) | 11.6 MiB | `other` |
-| [dasel_linux_386.gz](https://github.com/tomwright/dasel/releases/download/v3.12.0/dasel_linux_386.gz) | 4.6 MiB | `other` |
-| [dasel_linux_amd64](https://github.com/tomwright/dasel/releases/download/v3.12.0/dasel_linux_amd64) | 12.2 MiB | `native/linux/x64` |
-| [dasel_linux_amd64.gz](https://github.com/tomwright/dasel/releases/download/v3.12.0/dasel_linux_amd64.gz) | 4.8 MiB | `native/linux/x64` |
-| [dasel_linux_arm32](https://github.com/tomwright/dasel/releases/download/v3.12.0/dasel_linux_arm32) | 11.8 MiB | `native/linux/arm` |
-| [dasel_linux_arm32.gz](https://github.com/tomwright/dasel/releases/download/v3.12.0/dasel_linux_arm32.gz) | 4.5 MiB | `native/linux/arm` |
-| [dasel_linux_arm64](https://github.com/tomwright/dasel/releases/download/v3.12.0/dasel_linux_arm64) | 11.3 MiB | `native/linux/arm64` |
-| [dasel_linux_arm64.gz](https://github.com/tomwright/dasel/releases/download/v3.12.0/dasel_linux_arm64.gz) | 4.2 MiB | `native/linux/arm64` |
-| [dasel_windows_386.exe](https://github.com/tomwright/dasel/releases/download/v3.12.0/dasel_windows_386.exe) | 11.9 MiB | `native/win/x64` |
-| [dasel_windows_386.exe.gz](https://github.com/tomwright/dasel/releases/download/v3.12.0/dasel_windows_386.exe.gz) | 4.7 MiB | `native/win/x64` |
-| [dasel_windows_amd64.exe](https://github.com/tomwright/dasel/releases/download/v3.12.0/dasel_windows_amd64.exe) | 12.5 MiB | `native/win/x64` |
-| [dasel_windows_amd64.exe.gz](https://github.com/tomwright/dasel/releases/download/v3.12.0/dasel_windows_amd64.exe.gz) | 4.9 MiB | `native/win/x64` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/dasel) 上共有 **98** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**66** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `3.11.2` | ⚠️ outdated |
-| Debian 14 | `3.11.2` | ⚠️ outdated |
-| Debian 13 | `2.8.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.8.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.6.0` | ⚠️ outdated |
-| Homebrew | `3.12.0` | ✅ latest |
-| Nix unstable | `3.11.2` | ⚠️ outdated |
-| Void | `3.11.2` | ⚠️ outdated |
-| Alpine edge | `3.11.2` | ⚠️ outdated |
+| [dasel_darwin_amd64](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_darwin_amd64) | 12.5 MiB | `native/darwin/x64` |
+| [dasel_darwin_amd64.gz](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_darwin_amd64.gz) | 4.8 MiB | `native/darwin/x64` |
+| [dasel_darwin_arm64](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_darwin_arm64) | 11.5 MiB | `native/darwin/arm64` |
+| [dasel_darwin_arm64.gz](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_darwin_arm64.gz) | 4.4 MiB | `native/darwin/arm64` |
+| [dasel_linux_386](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_linux_386) | 11.7 MiB | `other` |
+| [dasel_linux_386.gz](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_linux_386.gz) | 4.6 MiB | `other` |
+| [dasel_linux_amd64](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_linux_amd64) | 12.3 MiB | `native/linux/x64` |
+| [dasel_linux_amd64.gz](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_linux_amd64.gz) | 4.8 MiB | `native/linux/x64` |
+| [dasel_linux_arm32](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_linux_arm32) | 11.9 MiB | `native/linux/arm` |
+| [dasel_linux_arm32.gz](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_linux_arm32.gz) | 4.5 MiB | `native/linux/arm` |
+| [dasel_linux_arm64](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_linux_arm64) | 11.3 MiB | `native/linux/arm64` |
+| [dasel_linux_arm64.gz](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_linux_arm64.gz) | 4.3 MiB | `native/linux/arm64` |
+| [dasel_windows_386.exe](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_windows_386.exe) | 12.0 MiB | `native/win/x64` |
+| [dasel_windows_386.exe.gz](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_windows_386.exe.gz) | 4.8 MiB | `native/win/x64` |
+| [dasel_windows_amd64.exe](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_windows_amd64.exe) | 12.6 MiB | `native/win/x64` |
+| [dasel_windows_amd64.exe.gz](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_windows_amd64.exe.gz) | 4.9 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -111,4 +95,4 @@ dasel 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T13:48:54Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T13:46:34Z._
