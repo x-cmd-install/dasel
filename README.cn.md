@@ -48,22 +48,22 @@ x install dasel
 
 ## 流行度
 
-- **Star**: 8,240 · **Fork**: 201 · **开放 issue**: 210 · **贡献者**: 47
+- **Star**: 8,249 · **Fork**: 205 · **开放 issue**: 210 · **贡献者**: 47
 
 ## 累计统计
 
-- **发布数**: 112 · **已合并 PR**: 227 · **开放 PR**: 6 · **已关闭 issue**: 198 · **开放 issue**: 12 · **提交数**: 918
+- **发布数**: 112 · **已合并 PR**: 227 · **开放 PR**: 8 · **已关闭 issue**: 198 · **开放 issue**: 12 · **提交数**: 918
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 27 | 3 | 2 | 0 | 36 |
-| last60d | 2026-10-14 | 2 | 33 | 4 | 3 | 1 | 37 |
-| 90d | 2026-09-14 | 2 | 36 | 4 | 3 | 1 | 40 |
-| last180d | 2026-06-16 | 4 | 42 | 5 | 5 | 1 | 46 |
-| 360d | 2025-12-18 | 24 | 65 | 6 | 20 | 1 | 139 |
-| last720d | 2024-12-23 | 28 | 84 | 6 | 37 | 3 | 208 |
+| 30d | 2026-11-14 | 2 | 27 | 5 | 2 | 0 | 36 |
+| last60d | 2026-10-15 | 2 | 33 | 6 | 3 | 1 | 37 |
+| 90d | 2026-09-15 | 2 | 36 | 6 | 3 | 1 | 40 |
+| last180d | 2026-06-17 | 4 | 42 | 7 | 5 | 1 | 46 |
+| 360d | 2025-12-19 | 22 | 65 | 8 | 20 | 1 | 139 |
+| last720d | 2024-12-24 | 28 | 84 | 8 | 37 | 3 | 208 |
 
 ## Release 资产
 
@@ -86,6 +86,22 @@ x install dasel
 | [dasel_windows_amd64.exe](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_windows_amd64.exe) | 12.6 MiB | `native/win/x64` |
 | [dasel_windows_amd64.exe.gz](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_windows_amd64.exe.gz) | 4.9 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/dasel) 上共有 **99** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**66** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `3.11.2` | ⚠️ outdated |
+| Debian 14 | `3.11.2` | ⚠️ outdated |
+| Debian 13 | `2.8.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.8.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.6.0` | ⚠️ outdated |
+| Homebrew | `3.12.1` | ✅ latest |
+| Nix unstable | `3.12.0` | ⚠️ outdated |
+| Void | `3.11.2` | ⚠️ outdated |
+| Alpine edge | `3.11.2` | ⚠️ outdated |
+
 ## 改进这些数据
 
 dasel 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `dasel` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -95,4 +111,4 @@ dasel 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T11:49:34Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T12:35:47Z._
