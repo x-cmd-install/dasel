@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 13055696,
       "digest": "sha256:8cded839db5cf83ec4a1e54f63e23e92e088acc20a2f93933117eaf269298722",
-      "download_count": 38,
+      "download_count": 44,
       "created_at": "2026-12-11T23:36:14Z",
       "updated_at": "2026-12-11T23:36:15Z",
       "browser_download_url": "https://github.com/TomWright/dasel/releases/download/v3.12.1/dasel_darwin_amd64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 5085362,
       "digest": "sha256:f57929f0933f6732ae40a4fe49bf14b1a29763d1a8cf7c00d3574b3a43bed38c",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-12-11T23:36:16Z",
       "updated_at": "2026-12-11T23:36:17Z",
       "browser_download_url": "https://github.com/TomWright/dasel/releases/download/v3.12.1/dasel_darwin_amd64.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 12067954,
       "digest": "sha256:ff8bd90d7020fc265a36fa1db196b9fe2605fe3409c1bcc6e6c7b739f7769970",
-      "download_count": 47,
+      "download_count": 68,
       "created_at": "2026-12-11T23:36:07Z",
       "updated_at": "2026-12-11T23:36:08Z",
       "browser_download_url": "https://github.com/TomWright/dasel/releases/download/v3.12.1/dasel_darwin_arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4600063,
       "digest": "sha256:e36678d8481e43587891f1d6cd6de05e1cdcd784fe2637e8388aa33523540d26",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-11T23:36:09Z",
       "updated_at": "2026-12-11T23:36:10Z",
       "browser_download_url": "https://github.com/TomWright/dasel/releases/download/v3.12.1/dasel_darwin_arm64.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 12247200,
       "digest": "sha256:305e03497a834c8f69255285cda9c8abc32c7854b37173d97ed1908090b55569",
-      "download_count": 23,
+      "download_count": 27,
       "created_at": "2026-12-11T23:36:06Z",
       "updated_at": "2026-12-11T23:36:07Z",
       "browser_download_url": "https://github.com/TomWright/dasel/releases/download/v3.12.1/dasel_linux_386"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 12894368,
       "digest": "sha256:faa0c23edcd91c400a9ce401a0b2ab0840a969b0c287fef6a79db498e0724001",
-      "download_count": 22887,
+      "download_count": 34173,
       "created_at": "2026-12-11T23:36:05Z",
       "updated_at": "2026-12-11T23:36:06Z",
       "browser_download_url": "https://github.com/TomWright/dasel/releases/download/v3.12.1/dasel_linux_amd64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 5045056,
       "digest": "sha256:9b33eeb53ec486ce1b62f619ccacb610b97d5faf3328017b7f98b295f5015b98",
-      "download_count": 37,
+      "download_count": 47,
       "created_at": "2026-12-11T23:36:08Z",
       "updated_at": "2026-12-11T23:36:08Z",
       "browser_download_url": "https://github.com/TomWright/dasel/releases/download/v3.12.1/dasel_linux_amd64.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 4757136,
       "digest": "sha256:17c307a1cf43cb46b92edafd813d76aff5f6817d3f3eaa918fee1745ae370964",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-11T23:36:15Z",
       "updated_at": "2026-12-11T23:36:16Z",
       "browser_download_url": "https://github.com/TomWright/dasel/releases/download/v3.12.1/dasel_linux_arm32.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 11862176,
       "digest": "sha256:8cbbb6f6c97f616c7ad5032aa12e355daa82a1e9de2ee505f76fa48e10c26549",
-      "download_count": 47,
+      "download_count": 67,
       "created_at": "2026-12-11T23:36:06Z",
       "updated_at": "2026-12-11T23:36:07Z",
       "browser_download_url": "https://github.com/TomWright/dasel/releases/download/v3.12.1/dasel_linux_arm64"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 12532224,
       "digest": "sha256:a997a59ccf59bdeb86b67a244cd618f204eb5d6335436e2c7dfd1626eb58b4dc",
-      "download_count": 39,
+      "download_count": 45,
       "created_at": "2026-12-11T23:36:10Z",
       "updated_at": "2026-12-11T23:36:11Z",
       "browser_download_url": "https://github.com/TomWright/dasel/releases/download/v3.12.1/dasel_windows_386.exe"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 4998605,
       "digest": "sha256:09238c1c2f3ac254ec31ee438040ebb6f808282eba013a99401c9fcf559ea970",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-12-11T23:36:12Z",
       "updated_at": "2026-12-11T23:36:13Z",
       "browser_download_url": "https://github.com/TomWright/dasel/releases/download/v3.12.1/dasel_windows_386.exe.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 13168128,
       "digest": "sha256:29d73c87bec630fe3188309f043e022d3a1dcb5e282609a1f5727b57f36f2c5a",
-      "download_count": 182,
+      "download_count": 221,
       "created_at": "2026-12-11T23:36:15Z",
       "updated_at": "2026-12-11T23:36:16Z",
       "browser_download_url": "https://github.com/TomWright/dasel/releases/download/v3.12.1/dasel_windows_amd64.exe"
