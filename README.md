@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,249 · **Forks**: 205 · **Open issues**: 210 · **Contributors**: 47
+- **Stars**: 8,183 · **Forks**: 206 · **Open issues**: 210 · **Contributors**: 47
 
 ## Totals (cumulative)
 
-- **Releases**: 112 · **Merged PRs**: 227 · **Open PRs**: 8 · **Closed issues**: 198 · **Open issues**: 12 · **Commits**: 918
+- **Releases**: 112 · **Merged PRs**: 227 · **Open PRs**: 10 · **Closed issues**: 198 · **Open issues**: 12 · **Commits**: 918
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 27 | 5 | 2 | 0 | 36 |
-| last60d | 2026-10-15 | 2 | 33 | 6 | 3 | 1 | 37 |
-| 90d | 2026-09-15 | 2 | 36 | 6 | 3 | 1 | 40 |
-| last180d | 2026-06-17 | 4 | 42 | 7 | 5 | 1 | 46 |
-| 360d | 2025-12-19 | 22 | 65 | 8 | 20 | 1 | 139 |
-| last720d | 2024-12-24 | 28 | 84 | 8 | 37 | 3 | 208 |
+| 30d | 2026-11-15 | 2 | 27 | 7 | 2 | 0 | 36 |
+| last60d | 2026-10-16 | 2 | 33 | 8 | 3 | 1 | 37 |
+| 90d | 2026-09-16 | 2 | 36 | 8 | 3 | 1 | 40 |
+| last180d | 2026-06-18 | 4 | 42 | 9 | 5 | 1 | 46 |
+| 360d | 2025-12-20 | 22 | 65 | 10 | 20 | 1 | 139 |
+| last720d | 2024-12-25 | 28 | 84 | 10 | 37 | 3 | 208 |
 
 ## Release assets
 
@@ -111,4 +111,4 @@ Install metadata for dasel lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T12:35:46Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T18:31:43Z._
