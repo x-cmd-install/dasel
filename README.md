@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,184 · **Forks**: 206 · **Open issues**: 210 · **Contributors**: 47
+- **Stars**: 8,185 · **Forks**: 206 · **Open issues**: 210 · **Contributors**: 47
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 2 | 27 | 7 | 2 | 0 | 36 |
-| last60d | 2026-10-18 | 2 | 32 | 7 | 3 | 1 | 37 |
-| 90d | 2026-09-18 | 2 | 36 | 8 | 3 | 1 | 40 |
-| last180d | 2026-06-20 | 4 | 42 | 9 | 5 | 1 | 46 |
-| 360d | 2025-12-22 | 22 | 65 | 10 | 19 | 1 | 139 |
-| last720d | 2024-12-27 | 28 | 84 | 10 | 37 | 3 | 208 |
+| 30d | 2026-11-18 | 2 | 25 | 7 | 1 | 0 | 36 |
+| last60d | 2026-10-19 | 2 | 32 | 7 | 3 | 1 | 37 |
+| 90d | 2026-09-19 | 2 | 36 | 8 | 3 | 1 | 40 |
+| last180d | 2026-06-21 | 3 | 42 | 9 | 5 | 1 | 46 |
+| 360d | 2025-12-23 | 22 | 65 | 10 | 19 | 1 | 139 |
+| last720d | 2024-12-28 | 28 | 84 | 10 | 37 | 3 | 208 |
 
 ## Release assets
 
@@ -86,22 +86,6 @@ Lowest-scoring checks:
 | [dasel_windows_amd64.exe](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_windows_amd64.exe) | 12.6 MiB | `native/win/x64` |
 | [dasel_windows_amd64.exe.gz](https://github.com/tomwright/dasel/releases/download/v3.12.1/dasel_windows_amd64.exe.gz) | 4.9 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **99** distros on [repology.org](https://repology.org/project/dasel). **8** are ✅ on the latest upstream release, **66** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.11.2` | ⚠️ outdated |
-| Debian 14 | `3.11.2` | ⚠️ outdated |
-| Debian 13 | `2.8.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.8.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.6.0` | ⚠️ outdated |
-| Homebrew | `3.12.1` | ✅ latest |
-| Nix unstable | `3.12.0` | ⚠️ outdated |
-| Void | `3.11.2` | ⚠️ outdated |
-| Alpine edge | `3.11.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for dasel lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dasel` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -111,4 +95,4 @@ Install metadata for dasel lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T04:46:14Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T04:01:38Z._
