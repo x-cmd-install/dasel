@@ -1,90 +1,23 @@
-- repo: wakemeops
-  subrepo: terminal
-  binname: dasel
-  visiblename: dasel
-  version: 3.4.1
-  origversion: 3.4.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: dasel
-  visiblename: dasel
-  version: 3.4.0
-  origversion: 3.4.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: dasel
-  visiblename: dasel
-  version: 3.3.1
-  origversion: 3.3.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: dasel
-  visiblename: dasel
-  version: 3.3.0
-  origversion: 3.3.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: dasel
-  visiblename: dasel
-  version: 3.2.3
-  origversion: 3.2.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: dasel
-  visiblename: dasel
-  version: 3.2.2
-  origversion: 3.2.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: dasel
-  visiblename: dasel
-  version: 3.2.1
-  origversion: 3.2.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: dasel
-  visiblename: dasel
-  version: 3.2.0
-  origversion: 3.2.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: parrot
-  subrepo: parrot/main
+- repo: gnuguix
   srcname: dasel
-  binnames:
-    - dasel
-    - golang-github-tomwright-dasel-dev
+  binname: dasel
   visiblename: dasel
-  version: 2.8.1
-  origversion: 2.8.1-1
+  version: 3.11.1
+  origversion: null
   status: outdated
+  summary: Tool to work with JSON, TOML, YAML, XML and CSV files
+- repo: aur
+  srcname: dasel
+  binname: dasel
+  visiblename: dasel
+  version: 3.12.1
+  origversion: 3.12.1-1
+  status: newest
+  summary: Select, put and delete data from CSV, HCL, INI, JSON, KDL, NDJSON, TOML, XML and YAML files with a single CLI tool
   maintainers:
-    - team+pkg-go@tracker.debian.org
-    - guilherme@puida.xyz
-  categories:
-    - misc
+    - kseistrup@aur
+  licenses:
+    - MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: dasel
@@ -215,19 +148,6 @@
     - michal@polanski.me
   licenses:
     - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: dasel
-  binname: dasel
-  visiblename: dasel
-  version: 2.8.1
-  origversion: 2.8.1-r10
-  status: outdated
-  summary: Query and modify data structures using selector strings
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
 - repo: aur
   srcname: dasel-bin
   binname: dasel-bin
@@ -243,6 +163,19 @@
 - repo: alpine_3_22
   subrepo: community
   srcname: dasel
+  binname: dasel
+  visiblename: dasel
+  version: 2.8.1
+  origversion: 2.8.1-r10
+  status: outdated
+  summary: Query and modify data structures using selector strings
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: dasel
   binname: dasel-bash-completion
   visiblename: dasel-bash-completion
   version: 2.8.1
@@ -331,6 +264,13 @@
     - michal@polanski.me
   licenses:
     - MIT
+- repo: homebrew
+  srcname: dasel
+  visiblename: dasel
+  version: 3.12.1
+  origversion: null
+  status: newest
+  summary: JSON, YAML, TOML, XML, and CSV query and modification tool
 - repo: alpine_3_24
   subrepo: community
   srcname: dasel
@@ -353,19 +293,6 @@
   origversion: 2.8.1-r17
   status: outdated
   summary: Bash completions for dasel
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: dasel
-  binname: dasel-fish-completion
-  visiblename: dasel-fish-completion
-  version: 2.8.1
-  origversion: 2.8.1-r17
-  status: outdated
-  summary: Fish completions for dasel
   maintainers:
     - michal@polanski.me
   licenses:
@@ -385,6 +312,19 @@
     - puida@debian.org
   categories:
     - misc
+- repo: alpine_3_24
+  subrepo: community
+  srcname: dasel
+  binname: dasel-fish-completion
+  visiblename: dasel-fish-completion
+  version: 2.8.1
+  origversion: 2.8.1-r17
+  status: outdated
+  summary: Fish completions for dasel
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
 - repo: alpine_3_24
   subrepo: community
   srcname: dasel
@@ -508,9 +448,9 @@
     - dasel
     - dasel-debuginfo
   visiblename: dasel
-  version: 3.11.2
-  origversion: 3.11.2-alt1
-  status: outdated
+  version: 3.12.1
+  origversion: 3.12.1-alt1
+  status: newest
   summary: Select, put and delete data from JSON, TOML, YAML, XML and CSV files with a single tool.
   maintainers:
     - zerospirit@altlinux.org
@@ -518,27 +458,6 @@
     - MIT
   categories:
     - Development/Other
-- repo: wakemeops
-  subrepo: terminal
-  binname: dasel
-  visiblename: dasel
-  version: 3.8.0
-  origversion: 3.8.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: aur
-  srcname: dasel
-  binname: dasel
-  visiblename: dasel
-  version: 3.12.1
-  origversion: 3.12.1-1
-  status: newest
-  summary: Select, put and delete data from CSV, HCL, INI, JSON, KDL, NDJSON, TOML, XML and YAML files with a single CLI tool
-  maintainers:
-    - kseistrup@aur
-  licenses:
-    - MIT
 - repo: chocolatey
   binname: dasel
   visiblename: dasel
@@ -650,21 +569,6 @@
     - ISC
   categories:
     - app-misc
-- repo: gnuguix
-  srcname: dasel
-  binname: dasel
-  visiblename: dasel
-  version: 3.11.1
-  origversion: null
-  status: outdated
-  summary: Tool to work with JSON, TOML, YAML, XML and CSV files
-- repo: homebrew
-  srcname: dasel
-  visiblename: dasel
-  version: 3.12.1
-  origversion: null
-  status: newest
-  summary: JSON, YAML, TOML, XML, and CSV query and modification tool
 - repo: homebrew
   srcname: dasel
   visiblename: dasel
@@ -827,6 +731,21 @@
     - guilherme@puida.xyz
   categories:
     - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: dasel
+  binnames:
+    - dasel
+    - golang-github-tomwright-dasel-dev
+  visiblename: dasel
+  version: 2.8.1
+  origversion: 2.8.1-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - guilherme@puida.xyz
+  categories:
+    - misc
 - repo: pkgsrc_2026_2
   srcname: textproc/dasel
   binname: dasel
@@ -913,21 +832,6 @@
   maintainers:
     - termux@github
 - repo: ubuntu_24_04
-  subrepo: noble-updates/universe
-  srcname: dasel
-  binnames:
-    - dasel
-    - golang-github-tomwright-dasel-dev
-  visiblename: dasel
-  version: 2.6.0
-  origversion: 2.6.0-1ubuntu0.3
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - guilherme@puida.xyz
-  categories:
-    - universe/misc
-- repo: ubuntu_24_04
   subrepo: noble/universe
   srcname: dasel
   binnames:
@@ -936,6 +840,21 @@
   visiblename: dasel
   version: 2.6.0
   origversion: 2.6.0-1build1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - guilherme@puida.xyz
+  categories:
+    - universe/misc
+- repo: ubuntu_24_04
+  subrepo: noble-updates/universe
+  srcname: dasel
+  binnames:
+    - dasel
+    - golang-github-tomwright-dasel-dev
+  visiblename: dasel
+  version: 2.6.0
+  origversion: 2.6.0-1ubuntu0.3
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -1105,6 +1024,87 @@
   visiblename: dasel
   version: 3.8.1
   origversion: 3.8.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: dasel
+  visiblename: dasel
+  version: 3.8.0
+  origversion: 3.8.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: dasel
+  visiblename: dasel
+  version: 3.4.1
+  origversion: 3.4.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: dasel
+  visiblename: dasel
+  version: 3.4.0
+  origversion: 3.4.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: dasel
+  visiblename: dasel
+  version: 3.3.1
+  origversion: 3.3.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: dasel
+  visiblename: dasel
+  version: 3.3.0
+  origversion: 3.3.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: dasel
+  visiblename: dasel
+  version: 3.2.3
+  origversion: 3.2.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: dasel
+  visiblename: dasel
+  version: 3.2.2
+  origversion: 3.2.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: dasel
+  visiblename: dasel
+  version: 3.2.1
+  origversion: 3.2.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: dasel
+  visiblename: dasel
+  version: 3.2.0
+  origversion: 3.2.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
